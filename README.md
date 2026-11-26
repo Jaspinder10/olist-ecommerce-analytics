@@ -19,7 +19,7 @@ An end-to-end analytics project evaluating **96,478 delivered orders** (`R$ 15.4
 
 **[View Live Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/jaspinder.singh5120/viz/OlistSupplyChainDashboard/OlistExecutiveDashboard?publish=yes)**
 
-![Olist E-Commerce Dashboard](images/dashboard.PNG)
+![Olist E-Commerce Dashboard](images/dashboard.png)
 
 ### Dashboard Highlights
 * **KPI Banner:** Tracks Total Revenue (`R$ 15.42M`), Total Delivered Orders (`96,478`), Repeat Purchase Rate (`3.00%`), Late Delivery Rate (`6.77%`), and Avg. Review Score (`4.16 / 5.00`).
